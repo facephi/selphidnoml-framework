@@ -15,8 +15,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/facephi-clienters/SDK-ZipZap-SPM.git", from: "1.0.0"),
-        // EST-1618: BlinkID framework follows publish channel (facephi for DEV).
-        .package(url: "https://github.com/facephi/FPhiMBWidgetiOS-framework.git", .exactItem("6.13.1")),
+        .package(url: "https://github.com/facephi-clienters/FPhiMBWidgetiOS-framework.git", .exactItem("6.13.1")),
     ],
     targets: [
         .target(
@@ -29,7 +28,7 @@ let package = Package(
             resources: [.copy("fphi-selphid-widget-resources-selphid-1.0.zip")]),
         .binaryTarget(
             name: "FPhiSelphIDWidgetiOS",
-            url: "https://facephicorp.jfrog.io/artifactory/spm-pro-fphi/WIDGET/Selphid/FPhiSelphIDWidgetiOSLight/1.42.0/FPhiSelphIDWidgetiOSLight.zip",
-            checksum: "12575c6ec8207eba57de1d4487ba471df2865bd3c9158213638f719329487c6e")
+            url: "https://facephicorp.jfrog.io/artifactory/spm-dev-fphi/WIDGET/Selphid/FPhiSelphIDWidgetiOSLight/1.42.1/FPhiSelphIDWidgetiOSLight.zip",
+            checksum: "a289b0268814f2eacbd1c86188f784bb7b991d7959bd313e36ce474d6e5b57ab")
     ]
 )
